@@ -45,12 +45,12 @@
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
                 android:gravity="center"
-                android:paddingTop="24dp"
+                android:paddingTop="16dp"
                 android:paddingBottom="24dp">
 
                 <ImageView
-                    android:layout_width="64dp"
-                    android:layout_height="64dp"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
                     android:src="@drawable/ic_crash_monitor"
                     android:importantForAccessibility="no" />
 
@@ -60,7 +60,7 @@
                     android:layout_marginTop="10dp"
                     android:text="CrashMonitor"
                     android:textColor="#FFFFFF"
-                    android:textSize="30sp"
+                    android:textSize="28sp"
                     android:fontFamily="sans-serif"
                     android:textStyle="bold" />
 
