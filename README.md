@@ -3,7 +3,14 @@
 CrashMonitor is a native Android application designed to demonstrate fatal and non-fatal exception handling using Firebase Crashlytics.
 
 The application intentionally generates NullPointerExceptions to demonstrate crash reporting, exception handling, contextual logging, and debugging through the Firebase Crashlytics dashboard.
+## Download APK
 
+[Download CrashMonitor v1.0.0](https://github.com/ShahzadAnsari13/CrashMonitor/releases/tag/v1.0.0)
+
+- Build Type: Debug APK
+- Minimum Android Version: Android 7.0 (API 24)
+- Tested on: Physical Android 14 device
+- 
 ## Features
 
 - Intentional fatal crash generation
